@@ -1,0 +1,3 @@
+﻿# Renomme ce fichier en apikey.txt et colle ta cle Gemini dedans.
+# apikey.txt est ignore par git : il ne partira jamais sur GitHub.
+COLLE_TA_CLE_ICI
